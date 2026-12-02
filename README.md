@@ -1,8 +1,8 @@
 # Fermat's little theorem
 
-**Statement.** If p is prime and p does not divide a, then aᵖ⁻¹ ≡ 1 (mod p).
+**Statement.** If p is prime, then for every integer a, p divides aᵖ − a; that is, aᵖ ≡ a (mod p).
 
-**Source.** Wikipedia, "Fermat's little theorem"; Freek Wiedijk, *Formalizing 100 Theorems*, item 10.
+**Source.** Wikipedia, "Fermat's little theorem" (lead); Hardy & Wright, *An Introduction to the Theory of Numbers*, Thm 70/71. (Freek's 100 lists Euler's generalisation as item 10.)
 
 **Status.** verified, Tier 1. This one is calibration: Mathlib already has the result, and we re-proved it to test the pipeline.
 
